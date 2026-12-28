@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Air Juggler</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Air Juggler</h1>
+  <p id="status">Bounce the balls with your hands. Gold is +3, pink heart gives a life, don't touch bombs.</p>
+  <nav>
+    <label>Difficulty
+      <select id="level">
+        <option value="0.7">Easy</option>
+        <option value="0.9" selected>Normal</option>
+        <option value="1.15">Hard</option>
+      </select>
+    </label>
+    <button id="camBtn">Play with webcam</button>
+    <button id="mouseBtn">Play with mouse</button>
+    <button id="pauseBtn">Pause (P)</button>
+    <button id="muteBtn">Sound on</button>
+  </nav>
+  <canvas id="game" width="640" height="480"></canvas>
+  <video id="video" playsinline muted hidden></video>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1675469240/hands.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/hand-pose-detection@2.0.1/dist/hand-pose-detection.min.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
